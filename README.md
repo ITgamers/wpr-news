@@ -13,6 +13,7 @@ Each item:
 | `created`    | ISO date and time                                    |
 | `expires`    | ISO date and time; not shown after this              |
 | `link`       | optional https link on an allowed domain             |
+| `linkLabel`  | optional button text, up to 28 characters; otherwise the button names the site ("Join us on Discord") |
 | `minVersion` | optional; only shown to this app version and newer   |
 | `maxVersion` | optional; only shown to this app version and older   |
 
