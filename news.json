@@ -1,4 +1,14 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "id": "2026-12-17-215-tenno-in-two-weeks",
+      "title": "215 Tenno in two weeks!",
+      "body": "Thank you for making Prime Rates part of your Warframe. Read the full message from the dev in #wpr-dev-messages on our Discord.",
+      "created": "2026-12-17T02:36:52.239Z",
+      "expires": "2026-12-24T02:36:52.239Z",
+      "link": "https://discord.gg/3aATYy8aKU",
+      "linkKind": "discord"
+    }
+  ]
 }
